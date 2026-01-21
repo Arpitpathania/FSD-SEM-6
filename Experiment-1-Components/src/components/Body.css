@@ -1,17 +1,17 @@
 .body {
     padding: 40px 20px;
     flex: 1;
-    background-color: #f7fafc;
+    background-color: #F8F9FA;
     text-align: center;
 }
 
 .body h2 {
-    color: #2d3748;
+    color: #FF6B6B;
     margin-bottom: 15px;
 }
 
 .body p {
-    color: #4a5568;
+    color: #34495E;
     font-size: 1.1rem;
     max-width: 600px;
     margin: 0 auto;
